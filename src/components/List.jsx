@@ -74,7 +74,6 @@ const List = () => {
             <div className="input-group">
               <input type="text" ref={handleInput} className="form-control bg-dark text-white border-secondary" placeholder="Enter Your Task" />
               <button type="submit" className="btn btn-gradient text-white px-4">
-                {console.log(isEdit)}
                 {isEdit ? <i className="fa-solid fa-pen"></i> : <i className="fas fa-plus"></i>}
               </button>
             </div>
@@ -121,5 +120,6 @@ const List = () => {
     </div>
   );
 };
+
 
 export default List;
